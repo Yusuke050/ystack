@@ -1,0 +1,13 @@
+{
+  "name": "ystack",
+  "owner": {
+    "name": "Yusuke050"
+  },
+  "plugins": [
+    {
+      "name": "ystack",
+      "source": "./",
+      "description": "信用して任せられるマネージャーを作るためのスキル集。"
+    }
+  ]
+}
