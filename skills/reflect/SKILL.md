@@ -65,5 +65,6 @@ disable-model-invocation: true
 
 - 入っているプラグインの写し（`~/.claude/plugins/` の下）は直さない。直すのは ystack のリポジトリの手元の写しだけにする。手元の場所が分からなければ、ユーザーに聞く。
 - 承認されたものだけ直す。
-- ystack を直したら、コミットして push する。push すれば、ほかの環境にも届く。
+- ystack を直したら、`.claude-plugin/plugin.json` の `version` を上げ、コミットして push する。`version` を上げないと、入れてある環境に更新が届かない。
+- push したら、この環境でも `claude plugin marketplace update ystack` と `claude plugin update ystack@ystack` を実行する。反映されるのは、次に開く会話から。
 - プロジェクトの側を直すときは、コミットと push もそのプロジェクトの決まりに従う。
