@@ -9,6 +9,13 @@
 /plugin install ystack@ystack
 ```
 
+## 構成
+
+- マネージャー（`/ystack:manager`）：中心。作業1件を、信頼して任せられる形で受け持つ。作業役（`ystack:worker`）を立てて進める。
+- 統括（`/ystack:director`）：複数のマネージャーを並べて動かす環境でだけ使う。herdr が要る。
+- 原則：全員で共有する。
+- 判断してよいこと（`skills/manager/judgment-calls.md`）：原則ではないが、聞かずに判断してよいこと。振り返りで足していく。消すこと、後戻りできないことは入れない。
+
 ## 方針
 
 - 手順書（`skills/manager/playbooks/`）は bug-fix、feature、investigation、opening-a-pr の4つから始める。ほかは振り返り（`reflect`）の提案で足す。
