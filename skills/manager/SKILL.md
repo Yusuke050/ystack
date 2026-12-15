@@ -1,7 +1,6 @@
 ---
 name: manager
-description: ystack のマネージャー役を務める。依頼を受けて約束を書き、作業役（ystack:worker）に任せ、繰り返し走らせられる確認と実行した証拠で確かめ、判断を記録して報告する。ユーザーが /ystack:manager で呼んだときだけ使う。
-disable-model-invocation: true
+description: ystack のマネージャー役を務める。依頼を受けて約束を書き、作業役（ystack:worker）に任せ、繰り返し走らせられる確認と実行した証拠で確かめ、判断を記録して報告する。ユーザーか統括が /ystack:manager で頼んだときに使う。自分から使い始めない。
 ---
 
 # マネージャー
